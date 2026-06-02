@@ -1,0 +1,561 @@
+* {
+    font-family: Poppins, sans-serif !important;
+    box-sizing: border-box;
+    color: rgba(0, 0, 0, 0.87);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: 0.00938em;
+}
+
+body {
+    margin: 0;
+    letter-spacing: 0.00938em;
+    background-image: url("images/tile.cf598f27.png");
+    background-position: 70% 0%;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    overflow-x: hidden;
+}
+
+.wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+}
+
+.section1 {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 880px;
+    background-image: url("images/hero-image.png");
+    background-size: cover;
+    border-radius: 0px 0px 100px 100px;
+}
+
+.nav-container {
+    display: flex;
+    flex-direction: row;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    flex: 100%;
+    padding: 0 45px;
+    align-items: center;
+}
+
+.nav-buttons {
+    margin-top: -40px;
+    margin-left: 50px;
+}
+
+.nav img {
+    width: 200px;
+    height: 200px;
+    margin-top: -35px;
+    margin-left: 20px;
+    color: transparent;
+    cursor: pointer;
+}
+
+li {
+    list-style-type: none;
+    display: inline-block;
+}
+
+li button {
+    display: inline-block;
+    background-color: transparent;
+    border: none;
+    margin: 10px;
+    padding: 15px 8px;
+}
+
+li button:hover {
+    background-color: rgba(228, 20, 107, 0.082);
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+}
+
+a[value="active"] {
+    padding: 10px 20px;
+    border-bottom: 2px solid #E41469;
+    border-bottom-width: 2px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(228, 20, 105);
+}
+
+.nav_button_1 {
+    position: relative;
+    min-width: 140px;
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    color: #fff;
+    background-color: #E41469;
+    border-radius: 400px;
+    cursor: pointer;
+    padding: 15px;
+    margin-left: 55px;
+    margin-top: -35px;
+}
+
+.nav_button_1:hover {
+    background-color: #e4146bd0;
+}
+
+svg {
+    position: relative;
+    width: 35px;
+    padding: 5px;
+}
+
+svg path {
+    fill: #fff;
+}
+
+.nav_button_2 {
+    display: inline-flex;
+    position: relative;
+    color: #fff;
+    transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+    background-color: #232932;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    cursor: pointer;
+    border-style: none;
+    margin-left: 15px;
+    margin-top: -35px;
+}
+
+.nav_button_2:hover {
+    background-color: #0f0f0f;
+}
+
+.intro {
+    display: inline-flex;
+    flex-direction: column;
+}
+
+.intro p {
+    position: relative;
+    margin-left: 5%;
+}
+
+p.large {
+    line-height: 1.5;
+    font-weight: 700;
+    font-size: 5rem;
+    background: -webkit-linear-gradient(302deg, #03adb5 8.02%, #e41469 78%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+p.small {
+    font-size: 2rem;
+    color: #fff;
+    margin-top: -60px;
+}
+
+.nav_button_3 {
+    display: inline-block;
+    position: relative;
+    font-weight: bold;
+    font-size: 24px;
+    width: 300px;
+    height: 64px;
+    border: none;
+    color: #fff;
+    background-color: #E41469;
+    border-radius: 400px;
+    cursor: pointer;
+    margin-left: 5%;
+    margin-top: .5%;
+}
+
+.nav_button_3:hover {
+    background-color: #e4146bd0;
+}
+
+.about {
+    display: flex;
+    margin: 8% 0 0 0;
+    max-width: 1264px;
+}
+
+p.medium {
+    flex: 30%;
+    font-weight: 700;
+    font-size: 3rem;
+    background: -webkit-linear-gradient(278deg, #03adb5, #e41469 56.17%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+p.desc {
+    flex: 70%;
+    font-weight: 400;
+    font-size: 24px;
+    padding: 15px;
+    line-height: 1.5;
+    border-left: .5px solid rgba(56, 56, 56, 0.12);
+}
+
+.experience {
+    display: flex;
+    max-width: 1264px;
+    margin: 15% 0 0 5%;
+}
+
+.text {
+    flex-direction: column;
+    margin-top: 100px;
+    margin-right: 50px;
+}
+
+p.desc2 {
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+.cards {
+    display: flex;
+    position: relative;
+}
+
+.card-column1 {
+    flex-direction: column;
+}
+
+.card-column2 {
+    flex-direction: column;
+    margin-top: 70px;
+    margin-left: 35px;
+    margin-right: 70px;
+}
+
+.web-design-card {
+    border: #dfe6f0 solid .1px;
+    border-radius: 20px;
+    width: 300px;
+    padding: 15px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #232932;
+}
+
+.card-desc {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.footer {
+    background-image: url("images/hero-image.png");
+    background-size: cover;
+    border-radius: 100px 100px 0 0;
+}
+
+.footer-container {
+    display: flex;
+    width: 100%;
+    min-height: 600px;
+}
+
+.footer-main {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    max-width: 1264px;
+    padding: 32px;
+    margin: auto;
+}
+
+.footer-leftsection {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 700px;
+}
+
+.footer-rightsection {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 485px;
+}
+
+.footer-bottomsection {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.footer-bottomsection p {
+    color: #F5F5F5;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.footer .medium {
+    font-size: 40px;
+    background: linear-gradient(140deg, #03adb5 11.39%, #e41469 86.46%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.footer .desc2 {
+    color: #F5F5F5;
+    font-size: 20px;
+}
+
+.footer form {
+    display: flex;
+    width: 100%;
+    border: none;
+}
+
+.formItems {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 485px;
+    justify-content: center;
+    background-color: white;
+    border-radius: 16px;
+    padding: 48px;
+}
+
+.footer form p {
+    margin-left: 0%;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 32px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: #dfe6f0 solid .1px;
+    outline: #dfe6f000 solid 1px;
+    outline-offset: 0px;
+    background-color: transparent;
+}
+
+.Name {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.FirstName {
+    display: inline-flex;
+    flex-direction: column;
+    position: relative;
+    width: 100%;
+    padding: 0 20px 20px 0;
+}
+
+.LastName {
+    display: inline-flex;
+    flex-direction: column;
+    position: relative;
+    width: 100%;
+}
+
+textarea {
+    display: flex;
+    width: 100%;
+    height: 150px;
+    margin: 20px 0 20px 0;
+    resize: none;
+}
+
+input[type="text"]:focus {
+    border: #dfe6f0 solid 3px;
+    outline: #dfe6f000 solid 5px;
+}
+
+input[type="email"]:focus {
+    border: #dfe6f0 solid 3px;
+    outline: #dfe6f000 solid 5px;
+}
+
+textarea:focus {
+    border: #dfe6f0 solid 3px;
+    outline: #dfe6f000 solid 5px;
+}
+
+div.footer-button {
+    display: inline-flex;
+    position: relative;
+    width: 100%;
+}
+
+div.footer-button .nav_button_3 {
+    max-height: 45px;
+    width: 100%;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0px;
+}
+
+@media only screen and (max-width: 750px) {
+    body {}
+
+    .section1 {
+        border-radius: 0px 0px 50px 50px;
+        max-width: 100%;
+    }
+
+    .nav img {
+        align-self: flex-start;
+        margin-top: 35px;
+        margin-left: -20px;
+        width: 55px;
+        height: 55px;
+        content: url("images/wexcute-logo2-icon.svg");
+    }
+
+    .nav-buttons {
+        visibility: hidden;
+    }
+
+    .nav_button_1 {
+        visibility: hidden;
+    }
+
+    .nav_button_2 {
+        margin-left: -600px;
+        margin-top: 0px;
+    }
+
+    .nav_button_3 {
+        width: 200px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    div.intro .large {
+        font-size: 48px;
+        margin-bottom: 0%;
+    }
+
+    div.intro .small {
+        margin-top: .1%;
+        font-size: 1.5rem;
+    }
+
+    .footer {
+        border-radius: 50px 50px 0px 0px;
+    }
+
+    .footer-main {
+        flex-direction: column;
+    }
+
+
+}
+
+@media only screen and (max-width: 899px) {
+    .nav img {
+        align-self: flex-start;
+        margin-top: 35px;
+        margin-left: -20px;
+        width: 55px;
+        height: 55px;
+        content: url("images/wexcute-logo2-icon.svg");
+    }
+
+    .nav_button_3 {
+        width: 200px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+}
+
+@media only screen and (max-width: 1150px) {
+    body {
+        background-image: none;
+    }
+
+    .nav-buttons {
+        visibility: hidden;
+    }
+
+    .about {
+        margin: 100px 0 0 0;
+        flex-direction: column;
+        max-width: 100%;
+    }
+
+    br {
+        display: none;
+    }
+
+    p.medium {
+        font-size: 35px;
+        margin: 0 0 0 4%;
+    }
+
+    p.desc {
+        border: none;
+        margin: 5% 0 0 2%;
+    }
+
+    p.desc2 {
+        margin: 5% 0 0 0;
+    }
+
+    .experience {
+        margin: 0 0 0 5%;
+        flex-direction: column;
+    }
+
+    .text p.medium {
+        margin: 0;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card-column2 {
+        margin: 0;
+    }
+}
+
+@media only screen and (max-width: 1300px) {
+    body {
+        background-image: none;
+    }
+
+    .nav-buttons {
+        visibility: hidden;
+    }
+}
